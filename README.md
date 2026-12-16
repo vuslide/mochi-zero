@@ -61,3 +61,6 @@ Thẻ microSD cắm trong DFPlayer: thư mục `01`, file `001.mp3` … `102.mp3
 Firmware, bộ biểu cảm và file vỏ in 3D chưa công khai. Nếu nhiều bạn muốn tự làm, mình sẽ đưa lên repo này.
 
 Làm việc với mạch điện luôn có rủi ro, hãy kiểm tra kỹ điện áp và chân cắm trước khi cấp nguồn.
+## Giấy phép
+
+Sơ đồ và tài liệu: [CC BY-NC 4.0](LICENSE) – ghi nguồn VU SLIDE, không dùng thương mại.
