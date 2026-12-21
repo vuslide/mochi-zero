@@ -1,22 +1,24 @@
-Mochi Zero - wiring diagram and documentation
-Copyright (c) 2026 VU SLIDE (https://www.youtube.com/@vuslide)
+MIT License
 
-The wiring diagram, README and other documentation in this repository are
-licensed under the Creative Commons Attribution-NonCommercial 4.0
-International License (CC BY-NC 4.0).
+Copyright (c) 2026 VU SLIDE
 
-You are free to share and adapt this material for non-commercial purposes,
-as long as you give appropriate credit to VU SLIDE, provide a link to the
-license, and indicate if changes were made. Commercial use (for example
-selling kits or products based on this material) is not permitted without
-written permission.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
----
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-Sơ đồ đấu nối và tài liệu trong repo này dùng giấy phép CC BY-NC 4.0:
-được chia sẻ, chỉnh sửa cho mục đích phi thương mại, phải ghi nguồn VU SLIDE;
-không được dùng thương mại (ví dụ bán kit, bán sản phẩm) khi chưa được đồng ý.
-
-Mochi Zero là dự án tự làm, lấy cảm hứng từ Dasai Mochi, không liên kết với Dasai.
+Phạm vi: áp dụng cho mã nguồn trong `firmware/` (.ino, .h) và `cong_cu/` (.py).
+Không áp dụng cho GIF, âm thanh, hình sơ đồ (xem LICENSE_TAI_NGUYEN.md) và thư viện bên thứ ba (xem NGUON_GOC.md).
